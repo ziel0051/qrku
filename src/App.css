@@ -1,0 +1,118 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Custom Animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(255, 196, 71, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 20px 5px rgba(255, 196, 71, 0.2);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.6s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.4s ease-out forwards;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Font Classes */
+.font-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-sans {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #131313;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3a3a;
+}
+
+/* Selection */
+::selection {
+  background: rgba(255, 196, 71, 0.3);
+  color: #f1f5fb;
+}
+
+/* Focus Styles */
+*:focus-visible {
+  outline: 2px solid #ffc447;
+  outline-offset: 2px;
+}
+
+/* Smooth transitions for interactive elements */
+button, input, .card {
+  transition: all 0.2s ease;
+}
+
+/* QR Code container styling */
+.qr-container svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Tab indicator animation */
+[data-state="active"] {
+  position: relative;
+}
+
+/* Toast styling override */
+[data-sonner-toast] {
+  background: #1a1a1a !important;
+  border: 1px solid #2a2a2a !important;
+  color: #f1f5fb !important;
+}
+
+/* Input autofill styling */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px #131313 inset;
+  -webkit-text-fill-color: #f1f5fb;
+}
